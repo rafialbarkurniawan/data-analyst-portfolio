@@ -66,4 +66,4 @@ Live Website: https://rafialbarkurniawan-data-analyst-portfolio-nine-orcin.verce
 
 Rafi Albar Kurniawan
 
-GitHub: httpts://github.com/rafialbarkurniawan
+GitHub: https://github.com/rafialbarkurniawan
