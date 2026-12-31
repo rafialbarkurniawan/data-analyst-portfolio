@@ -1,0 +1,114 @@
+.screenshot-section {
+    width: 100%;
+    margin: 32px auto;
+}
+
+.screenshot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,
+            minmax(min(100%, 380px), 1fr));
+    gap: 24px;
+    width: 100%;
+}
+
+.screenshot-card {
+    position: relative;
+    width: 100%;
+    padding: 0;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #f1f1f1;
+    cursor: zoom-in;
+}
+
+.screenshot-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 480px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.screenshot-card:hover img {
+    transform: scale(1.025);
+}
+
+.screenshot-overlay {
+    position: absolute;
+    inset: auto 0 0;
+    padding: 20px 12px;
+    color: white;
+    background: linear-gradient(transparent,
+            rgba(0, 0, 0, 0.7));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.screenshot-card:hover .screenshot-overlay {
+    opacity: 1;
+}
+
+.screenshot-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px;
+    background: rgba(0, 0, 0, 0.92);
+    cursor: zoom-out;
+}
+
+.screenshot-lightbox img {
+    display: block;
+    max-width: 100%;
+    max-height: 90vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    cursor: default;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 28px;
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 36px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .screenshot-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .screenshot-card img {
+        max-height: none;
+    }
+
+    .screenshot-lightbox {
+        padding: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .screenshot-section {
+        margin: 20px auto;
+    }
+
+    .screenshot-card {
+        border-radius: 8px;
+    }
+
+    .lightbox-close {
+        top: 12px;
+        right: 16px;
+    }
+}

@@ -34,7 +34,7 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-01/executive-summary.png",
-        caption: "Executive Summary",
+        alt: "Executive Summary",
       },
     ],
   },
@@ -74,7 +74,7 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-02/bike-sharing.png",
-        caption: "Bike Sharing",
+        alt: "Bike Sharing",
       },
     ],
   },
@@ -114,7 +114,7 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-03/online-retail-summary.png",
-        caption: "Online Retail Summary",
+        alt: "Online Retail Summary",
       },
     ],
   },
@@ -157,7 +157,7 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-04/delivery-performance-and-customer-satisfaction.png",
-        caption: "Delivery Performance And Customer Satisfaction",
+        alt: "Delivery Performance And Customer Satisfaction",
       },
     ],
   },
@@ -197,7 +197,7 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-05/economic-development-dashboard-ASEAN-GDP-per-Capita.png",
-        caption: "Economic Development Dashboard ASEAN GDP Per Capita",
+        alt: "Economic Development Dashboard ASEAN GDP Per Capita",
       },
     ],
   },
@@ -238,7 +238,7 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-06/bank-marketing-campaign-performance-dashboard.png",
-        caption: "Bank Marketing Campaign Performance Dashboard",
+        alt: "Bank Marketing Campaign Performance Dashboard",
       },
     ],
   },
@@ -277,7 +277,7 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-07/uk-road-safety-dashboard.png",
-        caption: "UK Road Safety Dashboard",
+        alt: "UK Road Safety Dashboard",
       },
     ],
   },
@@ -317,15 +317,15 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-08/student-performance-overview.png",
-        caption: "Student Performance Overview",
+        alt: "Student Performance Overview",
       },
       {
         src: "/images/projects/project-08/gabriel-pereira-school-detail.png",
-        caption: "Gabriel Pereira School Detail",
+        alt: "Gabriel Pereira School Detail",
       },
       {
         src: "/images/projects/project-08/mousinho-da-silva-school-detail.png",
-        caption: "Mousinho Da Silva School Detail",
+        alt: "Mousinho Da Silva School Detail",
       },
     ],
   },
@@ -366,7 +366,7 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-09/e-commerce-conversion-dashboard.png",
-        caption: "E Commerce Conversion Dashboard",
+        alt: "E Commerce Conversion Dashboard",
       },
     ],
   },
@@ -406,7 +406,7 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-10/seoul-bike-sharing-demand.png",
-        caption: "Seoul Bike Sharing Demand",
+        alt: "Seoul Bike Sharing Demand",
       },
     ],
   },
@@ -447,7 +447,7 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-11/energy-consumption-dashboard.png",
-        caption: "Energy Consumption Dashboard",
+        alt: "Energy Consumption Dashboard",
       },
     ],
   },
@@ -492,27 +492,27 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-12/month_revenue_analysis.png",
-        caption: "Month Revenue Analysis",
+        alt: "Month Revenue Analysis",
       },
       {
         src: "/images/projects/project-12/top_10_member_by_invoice.png",
-        caption: "Top 10 Member By Invoice",
+        alt: "Top 10 Member By Invoice",
       },
       {
         src: "/images/projects/project-12/genre_by_total_unit_sales.png",
-        caption: "Genre By Total Unit Sales",
+        alt: "Genre By Total Unit Sales",
       },
       {
         src: "/images/projects/project-12/average_transaction_value_by_country.png",
-        caption: "Average Transaction Value By Country",
+        alt: "Average Transaction Value By Country",
       },
       {
         src: "/images/projects/project-12/total_invoices.png",
-        caption: "Total Invoices",
+        alt: "Total Invoices",
       },
       {
         src: "/images/projects/project-12/total_invoices_by_country.png",
-        caption: "Total Invoices By Country",
+        alt: "Total Invoices By Country",
       },
     ],
   },
@@ -554,23 +554,23 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-13/total_orders.png",
-        caption: "Total Orders",
+        alt: "Total Orders",
       },
       {
         src: "/images/projects/project-13/total_order_details.png",
-        caption: "Total Order Details",
+        alt: "Total Order Details",
       },
       {
         src: "/images/projects/project-13/discount_range.png",
-        caption: "Discount Range",
+        alt: "Discount Range",
       },
       {
         src: "/images/projects/project-13/monthly_net_sales.png",
-        caption: "Monthly Net Sales",
+        alt: "Monthly Net Sales",
       },
       {
         src: "/images/projects/project-13/shipping_performance.png",
-        caption: "Shipping Performance",
+        alt: "Shipping Performance",
       },
     ],
   },
@@ -611,19 +611,19 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-14/customer_ranking_by_total_sales.png",
-        caption: "Customer Ranking By Total Sales",
+        alt: "Customer Ranking By Total Sales",
       },
       {
         src: "/images/projects/project-14/monthly_running_total_and_cumulative_sales.png",
-        caption: "Monthly Running Total And Cumulative Sales",
+        alt: "Monthly Running Total And Cumulative Sales",
       },
       {
         src: "/images/projects/project-14/sales_summary.png",
-        caption: "Sales Summary",
+        alt: "Sales Summary",
       },
       {
         src: "/images/projects/project-14/month_over_month_comparison_with.png",
-        caption: "Month Over Month Comparison With",
+        alt: "Month Over Month Comparison With",
       },
     ],
   },
@@ -692,7 +692,7 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-16/traffic-volume-and-peak-hour-analysis-dashboard.png",
-        caption: "Traffic Volume And Peak Hour Analysis Dashboard",
+        alt: "Traffic Volume And Peak Hour Analysis Dashboard",
       },
     ],
   },
@@ -754,7 +754,7 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-18/urban-air-quality-monitoring-dashboard.png",
-        caption: "Urban Air Quality Monitoring Dashboard",
+        alt: "Urban Air Quality Monitoring Dashboard",
       },
     ],
   },
@@ -798,7 +798,7 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-19/e-commerce-sales-dashboard.png",
-        caption: "E Commerce Sales Dashboard",
+        alt: "E Commerce Sales Dashboard",
       },
     ],
   },
@@ -860,11 +860,11 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-21/wine_quality_distribution.png",
-        caption: "Wine Quality Distribution",
+        alt: "Wine Quality Distribution",
       },
       {
         src: "/images/projects/project-21/wine_quality_correlation_heatmap.png",
-        caption: "Wine Quality Correlation Heatmap",
+        alt: "Wine Quality Correlation Heatmap",
       },
     ],
   },
@@ -913,31 +913,31 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-22/country_trend.png",
-        caption: "Country Trend",
+        alt: "Country Trend",
       },
       {
         src: "/images/projects/project-22/renewable_comparison.png",
-        caption: "Renewable Comparison",
+        alt: "Renewable Comparison",
       },
       {
         src: "/images/projects/project-22/gdp_renewable_scatter.png",
-        caption: "GDP Renewable Scatter",
+        alt: "GDP Renewable Scatter",
       },
       {
         src: "/images/projects/project-22/electricity_co2_scatter.png",
-        caption: "Electricity CO2 Scatter",
+        alt: "Electricity CO2 Scatter",
       },
       {
         src: "/images/projects/project-22/correlation_heatmap.png",
-        caption: "Correlation Heatmap",
+        alt: "Correlation Heatmap",
       },
       {
         src: "/images/projects/project-22/renewable_by_gdp_segment.png",
-        caption: "Renewable By GDP Segment",
+        alt: "Renewable By GDP Segment",
       },
       {
         src: "/images/projects/project-22/energy_development_dashboard.png",
-        caption: "Energy Development Dashboard",
+        alt: "Energy Development Dashboard",
       },
     ],
   },
@@ -986,19 +986,19 @@ const projects = [
     screenshots: [
       {
         src: "/images/projects/project-23/hourly_demand.png",
-        caption: "Hourly Demand",
+        alt: "Hourly Demand",
       },
       {
         src: "/images/projects/project-23/user_behavior.png",
-        caption: "User Behavior",
+        alt: "User Behavior",
       },
       {
         src: "/images/projects/project-23/season_demand.png",
-        caption: "Season Demand",
+        alt: "Season Demand",
       },
       {
         src: "/images/projects/project-23/weather_day_demand.png",
-        caption: "Weather Day Demand",
+        alt: "Weather Day Demand",
       },
     ],
   },

@@ -1,5 +1,6 @@
 import { useParams, Link } from "react-router-dom";
 import { projects } from "../data/projects";
+import ProjectScreenshot from "../components/ProjectScreenshot";
 
 function ProjectDetail() {
   const { id } = useParams();
@@ -10,7 +11,9 @@ function ProjectDetail() {
       <section className="page-container not-found">
         <p className="eyebrow">Project not found</p>
         <h1>We couldn't find this project.</h1>
-        <p>Check the project URL or return to the complete project collection.</p>
+        <p>
+          Check the project URL or return to the complete project collection.
+        </p>
         <Link to="/projects" className="btn btn-primary">
           Back to Projects
         </Link>
@@ -49,7 +52,10 @@ function ProjectDetail() {
         <div className="detail-main">
           <section className="detail-section">
             <h2>Business Problem</h2>
-            <p>{project.businessProblem || "Business problem documentation has not been added yet."}</p>
+            <p>
+              {project.businessProblem ||
+                "Business problem documentation has not been added yet."}
+            </p>
           </section>
 
           <section className="detail-section">
@@ -79,19 +85,14 @@ function ProjectDetail() {
 
           <section className="detail-section">
             <h2>Project Screenshots</h2>
+
             {project.screenshots?.length > 0 ? (
-              <div className="detail-screenshots">
-                {project.screenshots.map((image, index) => (
-                  <figure key={`${image.src}-${index}`}>
-                    <img
-                      src={image.src}
-                      alt={`${project.title} - ${image.caption}`}
-                      loading="lazy"
-                    />
-                    <figcaption>{image.caption}</figcaption>
-                  </figure>
-                ))}
-              </div>
+              <ProjectScreenshot
+                images={project.screenshots.map((image) => ({
+                  src: image.src,
+                  alt: `${project.title} - ${image.caption}`,
+                }))}
+              />
             ) : (
               <p className="muted-copy">Screenshots have not been added yet.</p>
             )}
@@ -101,16 +102,30 @@ function ProjectDetail() {
         <aside className="detail-sidebar">
           <section className="detail-section">
             <h2>Project Information</h2>
-            <p><strong>Dataset:</strong><br />{project.dataset || "Not specified"}</p>
-            <p><strong>Source:</strong><br />{project.source || "Not specified"}</p>
-            <p><strong>License:</strong><br />{project.license || "Not specified"}</p>
+            <p>
+              <strong>Dataset:</strong>
+              <br />
+              {project.dataset || "Not specified"}
+            </p>
+            <p>
+              <strong>Source:</strong>
+              <br />
+              {project.source || "Not specified"}
+            </p>
+            <p>
+              <strong>License:</strong>
+              <br />
+              {project.license || "Not specified"}
+            </p>
           </section>
 
           <section className="detail-section">
             <h2>Tools & Technologies</h2>
             <div className="project-tools">
               {project.tools.map((tool) => (
-                <span className="tool-tag" key={tool}>{tool}</span>
+                <span className="tool-tag" key={tool}>
+                  {tool}
+                </span>
               ))}
             </div>
           </section>
@@ -127,7 +142,9 @@ function ProjectDetail() {
                 View Repository <span aria-hidden="true">↗</span>
               </a>
             ) : (
-              <p className="muted-copy">Repository link has not been added yet.</p>
+              <p className="muted-copy">
+                Repository link has not been added yet.
+              </p>
             )}
           </section>
         </aside>
