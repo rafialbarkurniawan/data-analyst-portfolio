@@ -8,10 +8,10 @@ function ProjectScreenshot({ images = [] }) {
   useEffect(() => {
     if (!selectedImage) return;
 
-    // Simpan posisi scroll sebelum lightbox dibuka
+    // Save the scroll position before opening the lightbox
     const scrollY = window.scrollY;
 
-    // Simpan style body sebelumnya
+    // Save the previous body styles
     const previousBodyStyle = {
       position: document.body.style.position,
       top: document.body.style.top,
@@ -21,7 +21,7 @@ function ProjectScreenshot({ images = [] }) {
       overflow: document.body.style.overflow,
     };
 
-    // Kunci halaman agar tidak ikut scroll
+    // Lock the page to prevent scrolling
     document.body.style.position = "fixed";
     document.body.style.top = `-${scrollY}px`;
     document.body.style.left = "0";
@@ -29,7 +29,7 @@ function ProjectScreenshot({ images = [] }) {
     document.body.style.width = "100%";
     document.body.style.overflow = "hidden";
 
-    // Tutup dengan tombol Escape
+    // Close with the Escape key
     const handleKeyDown = (event) => {
       if (event.key === "Escape") {
         setSelectedImage(null);
@@ -41,7 +41,7 @@ function ProjectScreenshot({ images = [] }) {
     return () => {
       window.removeEventListener("keydown", handleKeyDown);
 
-      // Kembalikan style body seperti semula
+      // Restore the previous body styles
       document.body.style.position = previousBodyStyle.position;
       document.body.style.top = previousBodyStyle.top;
       document.body.style.left = previousBodyStyle.left;
@@ -49,7 +49,7 @@ function ProjectScreenshot({ images = [] }) {
       document.body.style.width = previousBodyStyle.width;
       document.body.style.overflow = previousBodyStyle.overflow;
 
-      // Kembalikan pengguna ke posisi scroll sebelumnya
+      // Restore the previous scroll position
       window.scrollTo(0, scrollY);
     };
   }, [selectedImage]);
